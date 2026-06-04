@@ -1,0 +1,21 @@
+{
+  "$schema_comment": "Append-only style registry for skills, tools, and subagents contributed to the central library.",
+  "version": "1.0.0",
+  "updated_at": null,
+  "entries": [
+    {
+      "id": "{{EXAMPLE_UUID_OR_SLUG}}",
+      "type": "skill",
+      "name": "{{SKILL_SLUG}}",
+      "path": "skills/project-contributed/{{SKILL_SLUG}}/SKILL.md",
+      "origin_project": "{{PROJECT_NAME}}",
+      "author": "{{AUTHOR_NAME}}",
+      "machine_id": "{{MACHINE_ID}}",
+      "created_at": "{{ISO8601_DATETIME}}",
+      "version": "0.1.0",
+      "description": "{{ONE_LINE_DESCRIPTION}}",
+      "license": "{{LICENSE_OR_INTERNAL}}",
+      "notes": "{{TODO: optional migration or breaking-change notes}}"
+    }
+  ]
+}

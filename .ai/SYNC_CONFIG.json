@@ -1,0 +1,9 @@
+{
+  "schema_comment": "Per-project bridge file pointing at the central AI library folder synced across machines.",
+  "project_name": "{{PROJECT_NAME}}",
+  "project_key": "{{PROJECT_KEY}}",
+  "central_sync_path": "{{CENTRAL_SYNC_PATH}}",
+  "last_synced": null,
+  "contributed_skills": [],
+  "notes": "{{TODO: Optional notes about machine-specific quirks or sync provider}}"
+}
